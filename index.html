@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="胡佳宇的前端自我介绍：关注体验、界面质感与工程可维护性的前端工程师。"
+    />
+    <title>胡佳宇 · 前端自我介绍</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+    <div class="spotlight" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="logo" href="#top">HJY</a>
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span class="sr-only">打开导航</span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="页面导航">
+        <a href="#about">关于</a>
+        <a href="#skills">技能</a>
+        <a href="#approach">理念</a>
+        <a href="#contact">联系</a>
+        <button class="theme-toggle" type="button" aria-label="切换主题">
+          切换主题
+        </button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero">
+        <p class="eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          Frontend Engineer
+        </p>
+        <h1>
+          你好，我是<br />
+          <span class="name">胡佳宇</span>
+        </h1>
+        <p class="lede">
+          我用界面把产品讲清楚，用代码把体验做稳。<br />
+          关注交互、质感，也关注组件能不能长期改下去。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#skills">看我的技能栈</a>
+          <a
+            class="btn btn-ghost"
+            href="https://github.com/Hu-jiayu"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+        </div>
+        <p class="typing" aria-live="polite">
+          <span class="prompt">$</span>
+          <span id="typed-line"></span>
+          <span class="caret" aria-hidden="true"></span>
+        </p>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="section-heading">
+          <p class="kicker">01 — 关于我</p>
+          <h2>把复杂交互做成简单路径</h2>
+        </div>
+        <div class="about-grid">
+          <figure class="portrait">
+            <img
+              src="https://avatars.githubusercontent.com/u/157870988?v=4"
+              alt="胡佳宇的 GitHub 头像"
+              width="280"
+              height="280"
+            />
+            <figcaption>Hu Jiayu · 前端工程师</figcaption>
+          </figure>
+          <div class="about-copy">
+            <p>
+              我是一名前端工程师，习惯从用户怎么走完一条路径开始想问题：信息是否够清楚、反馈是否及时、在手机上是否仍然好用。
+            </p>
+            <p>
+              日常工作里，我会把设计稿还原成可复用组件，也会把复杂流程拆成状态明确的界面。好的前端不只是「看起来对」，还要加载快、边界清晰、改起来安心。
+            </p>
+            <p>
+              目前持续打磨 Web 体验，乐意和设计、后端一起把产品从能用做到好用。
+            </p>
+            <pre class="code-card" tabindex="0"><code>const huJiayu = {
+  name: "胡佳宇",
+  role: "Frontend Engineer",
+  focus: ["体验", "组件化", "可维护性"],
+  stack: ["HTML", "CSS", "JavaScript", "TypeScript"],
+  currently: "打造有质感的 Web 界面",
+};</code></pre>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="section-heading">
+          <p class="kicker">02 — 技能栈</p>
+          <h2>用得熟的工具，写得稳的界面</h2>
+        </div>
+        <ul class="skill-grid">
+          <li>
+            <h3>语言基础</h3>
+            <p>HTML、CSS、JavaScript、TypeScript</p>
+            <div class="bar" style="--level: 92%"><span></span></div>
+          </li>
+          <li>
+            <h3>框架与组件</h3>
+            <p>React、Vue、可复用 UI 组件设计</p>
+            <div class="bar" style="--level: 86%"><span></span></div>
+          </li>
+          <li>
+            <h3>工程化</h3>
+            <p>Vite、Git、npm、模块化与构建流程</p>
+            <div class="bar" style="--level: 80%"><span></span></div>
+          </li>
+          <li>
+            <h3>体验与品质</h3>
+            <p>响应式布局、动效、无障碍、性能优化</p>
+            <div class="bar" style="--level: 84%"><span></span></div>
+          </li>
+        </ul>
+        <ul class="chip-row" aria-label="技术关键词">
+          <li>语义化 HTML</li>
+          <li>现代 CSS</li>
+          <li>ESNext</li>
+          <li>TypeScript</li>
+          <li>React</li>
+          <li>Vue</li>
+          <li>Vite</li>
+          <li>Git</li>
+          <li>响应式</li>
+          <li>无障碍</li>
+        </ul>
+      </section>
+
+      <section id="approach" class="section">
+        <div class="section-heading">
+          <p class="kicker">03 — 工作理念</p>
+          <h2>先走得通，再走得漂亮</h2>
+        </div>
+        <div class="card-grid">
+          <article>
+            <p class="card-index">01</p>
+            <h3>体验优先</h3>
+            <p>
+              先保证用户能完成任务，再打磨视觉与动效。空状态、加载、错误提示都算产品的一部分。
+            </p>
+          </article>
+          <article>
+            <p class="card-index">02</p>
+            <h3>组件化</h3>
+            <p>
+              把重复界面收成积木：命名清楚、职责单一、样式可组合，减少下一次改动的成本。
+            </p>
+          </article>
+          <article>
+            <p class="card-index">03</p>
+            <h3>工程纪律</h3>
+            <p>
+              可读、可测、可回滚。代码既要给用户看效果，也要给同事看意图。
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="section-heading">
+          <p class="kicker">04 — 联系</p>
+          <h2>一起把界面做好一点</h2>
+        </div>
+        <p class="contact-copy">
+          欢迎通过 GitHub 交流前端、组件和体验相关的问题。
+        </p>
+        <a
+          class="btn btn-primary"
+          href="https://github.com/Hu-jiayu"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          访问 GitHub @Hu-jiayu
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> 胡佳宇 · 前端自我介绍</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
